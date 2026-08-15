@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+project_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+python_bin="$project_dir/.venv/bin/python"
+
+if [[ ! -x "$python_bin" ]]; then
+    echo "Not set up yet. Run: ./setup.sh" >&2
+    exit 1
+fi
+
+cd "$project_dir"
+exec "$python_bin" -m cli.downloader "$@"

@@ -1,0 +1,11 @@
+.venv/
+.venv.backup.*/
+.venv.staging.*/
+__pycache__/
+*.py[cod]
+*.part
+*.ytdl
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
